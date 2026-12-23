@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A UNIVERSE — a colourful learning space for notes, resources, study inspiration and shared learning materials.">
+  <meta name="theme-color" content="#6c4df6">
+  <meta property="og:title" content="A UNIVERSE — Learn beyond limits">
+  <meta property="og:description" content="Discover notes, learning resources and inspiration in one colourful place.">
+  <title>A UNIVERSE — Learn Beyond Limits</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> YOUR NEXT BIG IDEA STARTS HERE <span class="announcement-star">✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="A Universe home"><span class="brand-mark">✦</span><span>A <b>UNIVERSE</b><small>LEARN BEYOND LIMITS</small></span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#home" class="active">Home</a><a href="#resources">Resources</a><a href="#gallery">Explore</a><a href="#share">Share files</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#resources">Start exploring <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-icon">✧</span> A LITTLE CURIOUSNESS GOES A LONG WAY</div>
+        <h1>Your world.<br>Your ideas.<br><span class="gradient-text">Your universe.</span></h1>
+        <p class="hero-description">A colourful corner of the internet to discover study resources, collect inspiration and share knowledge with curious minds.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#resources">Explore resources <span>↗</span></a><a class="button button-soft" href="#share"><span class="play-icon">↑</span> Share a file</a></div>
+        <div class="hero-proof"><div class="avatar-stack"><span>✦</span><span>π</span><span>文</span><span>∞</span></div><div><strong>Curiosity lives here</strong><small>Made for learners, by learners</small></div></div>
+      </div>
+      <div class="hero-art reveal" aria-label="Colourful abstract universe illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="planet planet-main"><span>✦</span></div><div class="planet planet-pink"></div><div class="planet planet-yellow"></div>
+        <div class="floating-card card-note"><span class="mini-icon purple">✎</span><div><b>Keep learning</b><small>One page at a time</small></div></div>
+        <div class="floating-card card-spark"><span>✦</span><b>Think bigger.</b></div>
+        <div class="tiny-star star-a">✦</div><div class="tiny-star star-b">✧</div><div class="tiny-star star-c">✦</div>
+        <div class="art-caption">THE UNIVERSE IS YOURS TO EXPLORE <span>↗</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Website highlights"><div class="ticker-track"><span>LEARN SOMETHING NEW ✦</span><span>SHARE WHAT YOU KNOW ✦</span><span>STAY CURIOUS ✦</span><span>MAKE IDEAS HAPPEN ✦</span><span>LEARN SOMETHING NEW ✦</span><span>SHARE WHAT YOU KNOW ✦</span><span>STAY CURIOUS ✦</span><span>MAKE IDEAS HAPPEN ✦</span></div></section>
+
+    <section class="section-wrap resources-section" id="resources">
+      <div class="section-heading reveal"><div><div class="eyebrow">YOUR LEARNING TOOLKIT</div><h2>Find your <span class="gradient-text">next thing.</span></h2></div><p>From quick revision to fresh inspiration, start wherever your curiosity takes you.</p></div>
+      <div class="resource-grid">
+        <article class="resource-card card-lilac reveal"><div class="resource-icon">📚</div><span class="card-number">01 / STUDY</span><h3>Study resources</h3><p>Organise your notes, revision sheets and useful learning links in one place.</p><a href="#share" class="text-link">Browse shared files <span>↗</span></a><div class="card-decoration">Aa</div></article>
+        <article class="resource-card card-peach reveal"><div class="resource-icon">🧠</div><span class="card-number">02 / DISCOVER</span><h3>Curious minds</h3><p>Explore ideas across science, technology, arts, geography and more.</p><a href="#gallery" class="text-link">Explore the gallery <span>↗</span></a><div class="card-decoration">?</div></article>
+        <article class="resource-card card-mint reveal"><div class="resource-icon">🚀</div><span class="card-number">03 / CREATE</span><h3>Make & share</h3><p>Have a helpful file? Share it with others and make learning collaborative.</p><a href="#share" class="text-link">Share a resource <span>↗</span></a><div class="card-decoration">↗</div></article>
+      </div>
+    </section>
+
+    <section class="gallery-section" id="gallery"><div class="section-wrap">
+      <div class="section-heading reveal"><div><div class="eyebrow">A VISUAL BREATHER</div><h2>Ideas in <span class="gradient-text">orbit.</span></h2></div><p>A mini gallery of the things that make us wonder, explore and imagine.</p></div>
+      <div class="gallery-grid">
+        <figure class="gallery-item gallery-large reveal"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1100&q=85" alt="Earth and glowing digital network from space" loading="lazy"><figcaption><span>01 / OUR PLANET</span><b>Look at the bigger picture</b></figcaption></figure>
+        <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=800&q=85" alt="Colourful scientific glassware in a laboratory" loading="lazy"><figcaption><span>02 / EXPERIMENT</span><b>Ask better questions</b></figcaption></figure>
+        <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=85" alt="Circuit board and electronic components" loading="lazy"><figcaption><span>03 / TECHNOLOGY</span><b>Build what comes next</b></figcaption></figure>
+        <figure class="gallery-item reveal"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=85" alt="Mountain landscape beneath a wide sky" loading="lazy"><figcaption><span>04 / DISCOVER</span><b>There is more out there</b></figcaption></figure>
+      </div>
+    </div></section>
+
+    <section class="share-section section-wrap" id="share">
+      <div class="share-intro reveal"><div class="eyebrow">KNOWLEDGE GROWS WHEN SHARED</div><h2>Got something<br>worth <span class="gradient-text">sharing?</span></h2><p>Upload study notes, worksheets, presentations or helpful PDFs. With cloud storage configured, shared files can be accessed by everyone who visits this site.</p><div class="share-note"><span>✦</span><div><b>Community-powered learning</b><small>Share useful resources. Keep personal or sensitive files private.</small></div></div></div>
+      <div class="upload-panel reveal"><div class="upload-panel-head"><div><span class="upload-icon">↑</span><h3>Resource library</h3></div><span class="live-pill"><i></i> <span id="storage-status">Checking storage</span></span></div>
+        <p class="panel-hint" id="upload-help">Choose a file to preview it here. Public cloud sharing requires the one-time setup described in README.</p>
+        <label class="dropzone" id="dropzone" for="file-input"><span class="upload-cloud">☁</span><b>Drop your file here</b><span>or <u>browse files</u></span><small>PDF, DOCX, PPTX, JPG, PNG, ZIP · max 20 MB</small></label>
+        <input type="file" id="file-input" accept=".pdf,.doc,.docx,.ppt,.pptx,.txt,.jpg,.jpeg,.png,.zip" hidden>
+        <div id="selected-file" class="selected-file" hidden></div>
+        <div class="upload-actions"><input id="resource-title" type="text" maxlength="80" placeholder="Resource title (optional)" aria-label="Resource title"><button class="button button-primary" id="upload-button" type="button">Upload resource ↗</button></div>
+        <div id="upload-message" class="status-message" role="status" aria-live="polite"></div>
+        <div class="library-heading"><b>Community resources</b><span id="resource-count">0 files</span></div>
+        <div id="resource-list" class="resource-list"><div class="empty-library"><span>✧</span><p>No shared resources yet. Be the first to add one!</p></div></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact"><div class="section-wrap contact-wrap"><div class="contact-copy reveal"><div class="eyebrow">LET'S CONNECT</div><h2>Have a question?<br><span class="gradient-text">Say hello.</span></h2><p>Share feedback, suggest a resource category or tell us what you would love to see next.</p><div class="contact-detail"><span>✉</span><div><b>Email the website owner</b><small>Set your email in <code>script.js</code> before publishing.</small></div></div></div>
+      <form id="contact-form" class="contact-form reveal"><label for="contact-name">Your name</label><input id="contact-name" name="name" required maxlength="80" placeholder="What should we call you?"><label for="contact-email">Your email</label><input id="contact-email" name="email" type="email" required maxlength="120" placeholder="you@example.com"><label for="contact-message">Your message</label><textarea id="contact-message" name="message" required maxlength="2000" rows="4" placeholder="Write your message here..."></textarea><button class="button button-primary" type="submit">Prepare message <span>↗</span></button><p class="form-note">This opens your email app to send the message. It does not silently store or send your personal data.</p><div id="contact-status" role="status" class="status-message"></div></form>
+    </div></section>
+  </main>
+
+  <footer class="footer"><div class="section-wrap footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">✦</span><span>A <b>UNIVERSE</b><small>LEARN BEYOND LIMITS</small></span></a><p>Made for curious minds, everywhere. <span>✦</span></p><a href="#home" class="back-top">Back to top ↑</a></div><div class="footer-bottom">© <span id="year"></span> A UNIVERSE · Keep learning. Keep wondering.</div></footer>
+</body>
+</html>
